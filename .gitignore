@@ -1,0 +1,11 @@
+data/raw_videos/
+data/processed/
+report/videos/
+__pycache__/
+*.pyc
+~$*
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
